@@ -1,3 +1,4 @@
+import Demo from './components/Demo'
 import Versions from './components/Versions'
 
 function App(): React.JSX.Element {
@@ -5,6 +6,7 @@ function App(): React.JSX.Element {
 
   return (
     <>
+      <Demo />
         <div className="action">
           <a target="_blank" rel="noreferrer" onClick={ipcHandle}>
             Send IPC
